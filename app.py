@@ -13,7 +13,7 @@ from langchain_core.tools import tool
 
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "sqlite:///./hcp_crm.db",
+    "sqlite:///:memory:",
 )
 
 if DATABASE_URL.startswith("sqlite"):

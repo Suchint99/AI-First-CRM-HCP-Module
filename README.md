@@ -51,6 +51,21 @@ A FastAPI backend for Healthcare Professional (HCP) relationship management with
    git push -u origin main
    ```
 
+## How to deploy publicly
+
+This repo is ready for deployment to services like Railway, Render, or Fly.io.
+
+If you use Railway:
+1. Create an account at https://railway.app.
+2. Connect your GitHub account.
+3. Create a new project from your repository.
+4. Railway will detect `requirements.txt`, `runtime.txt`, and `Procfile`.
+5. Deploy and open the public URL.
+
+Once deployed, visitors can use:
+- `https://<your-app>.railway.app/`
+- `https://<your-app>.railway.app/docs`
+
 ## What to add to your resume
 
 **AI-First CRM HCP Module**
