@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+langchain-groq
+langgraph
+langchain-core
+sqlalchemy
+psycopg2-binary
+pymysql
